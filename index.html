@@ -5,11 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portfolio of Brijesh M, Python Developer focused on AI document intelligence, OCR, LLM integration, vision-language models, and backend systems."
+      content="Brijesh M, AI Engineer in Bangalore building production document AI, OCR + VLM pipelines, PII redaction, LangGraph agents and Python backends."
     />
+    <meta name="theme-color" content="#05080a" />
+    <meta property="og:title" content="Brijesh M | AI Engineer" />
+    <meta
+      property="og:description"
+      content="Production document AI, LLM agents and Python backends. OCR + VLM pipelines serving 1,000+ documents a day."
+    />
+    <meta property="og:type" content="website" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Brijesh M | AI Systems Developer</title>
+    <title>Brijesh M | AI Engineer</title>
     <script>
+      (function () {
+        var theme;
+        try {
+          theme = localStorage.getItem("theme");
+        } catch (e) {}
+        if (theme !== "light" && theme !== "dark") {
+          theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
       if ("scrollRestoration" in history) {
         history.scrollRestoration = "manual";
       }
@@ -20,7 +37,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
   </head>
